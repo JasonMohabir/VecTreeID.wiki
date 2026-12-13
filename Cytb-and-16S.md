@@ -6,7 +6,7 @@ The markers read different parts of vertebrate mitochondrial DNA. **cytb** encod
 
 ## What each marker detected
 
-![Blood-meal detections by mosquito group, host and marker. The counts from section 3.5 are detailed below.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/host-markers.jpg)
+![Blood-meal detections by mosquito group, host and marker. The counts from section 3.5 are detailed below.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/host-markers.jpg)
 
 [Section 3.5 of Lima-Cordón et al. (2025)](https://doi.org/10.1111/1755-0998.14088) reports the following detections. Where the authors name a host without giving a count, the lists below preserve that distinction.
 
@@ -22,7 +22,7 @@ The markers read different parts of vertebrate mitochondrial DNA. **cytb** encod
 
 ## Why the counts differ in Figure 5C
 
-The bars in [Figure 5C](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/study-figure-5.jpg) cover **all reported hosts** for each mosquito group. For example, the *Anopheles* bars cover the whole genus. The 49 and 54 above count only human detections in *An. darlingi*.
+The bars in [Figure 5C](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/study-figure-5.jpg) cover **all reported hosts** for each mosquito group. For example, the *Anopheles* bars cover the whole genus. The 49 and 54 above count only human detections in *An. darlingi*.
 
 | Mosquito group | cytb bar label | 16S bar label |
 | --- | ---: | ---: |
@@ -36,10 +36,10 @@ One mosquito can also contribute several host names. In Table S1, the cytb entry
 
 ## How specific is the chicken identification?
 
-![A cytb sequence matched Gallus gallus at 98% identity. The selected reference branches also include Gallus sonneratii. The reported identification was Gallus.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/gallus-tree.png)
+![A cytb sequence matched Gallus gallus at 98% identity. The selected reference branches also include Gallus sonneratii. The reported identification was Gallus.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/gallus-tree.png)
 
 *Selected branches redrawn from [Lima-Cordón et al. (2025), Figure 6B](https://doi.org/10.1111/1755-0998.14088) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The diamond marks the closest sequence match. Placement weights are omitted. The illustration is AI-generated.*
 
-[Figure 6B](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/study-figure-6.jpg) illustrates a cytb sequence whose closest match was *Gallus gallus* at **98% sequence identity**. Its [placement on the tree](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement) supported the genus *Gallus*. The percentage describes how closely the sequences match. It gives no probability that the host was a particular species.
+[Figure 6B](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/study-figure-6.jpg) illustrates a cytb sequence whose closest match was *Gallus gallus* at **98% sequence identity**. Its [placement on the tree](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement) supported the genus *Gallus*. The percentage describes how closely the sequences match. It gives no probability that the host was a particular species.
 
 [Animals behind the blood-meal names](https://github.com/JasonMohabir/VecTreeID/wiki/Blood-meals) · [Plant DNA and rbcL](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA) · [All field results](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results)

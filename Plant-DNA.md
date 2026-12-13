@@ -6,7 +6,7 @@ A mosquito from Guyana carried DNA from both a human and a passionflower. In [Ta
 
 The study used **rbcL**, a chloroplast gene, to recognize plant DNA. [Lima-Cordón et al. (2025), §3.5](https://doi.org/10.1111/1755-0998.14088) reported plant signals in **72 of 549 mosquitoes tested (13.1%)**. Urticaceae, the nettle family, was the most common group.
 
-![Eight illustrative plant groups. The most frequent family was Urticaceae. The passionflower placement resolved to genus.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/plant-groups.jpg)
+![Eight illustrative plant groups. The most frequent family was Urticaceae. The passionflower placement resolved to genus.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/plant-groups.jpg)
 
 *AI-generated botanical illustrations. The drawings show representatives of the reported groups at different scales.*
 
@@ -16,15 +16,15 @@ The study used **rbcL**, a chloroplast gene, to recognize plant DNA. [Lima-Cord�
 | *Anopheles* species | Urticaceae |
 | Other mosquito taxa | Urticaceae, Poaceae and Malpighiaceae |
 
-[Figure 5C](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/study-figure-5.jpg) also distinguishes Apiaceae and the passionflower genus *Passiflora*. It groups some records under other rosids and other monocots. These labels span several taxonomic ranks, so counting the legend entries would give a misleading estimate of plant species richness.
+[Figure 5C](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/study-figure-5.jpg) also distinguishes Apiaceae and the passionflower genus *Passiflora*. It groups some records under other rosids and other monocots. These labels span several taxonomic ranks, so counting the legend entries would give a misleading estimate of plant species richness.
 
 ## Can we name the flower?
 
-![Three rbcL references tie at 99% identity. Passiflora sp. SH-2010, P. odontophylla and P. edulis all support the genus Passiflora.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/passiflora-tree.png)
+![Three rbcL references tie at 99% identity. Passiflora sp. SH-2010, P. odontophylla and P. edulis all support the genus Passiflora.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/passiflora-tree.png)
 
 *Selected branches redrawn from [Lima-Cordón et al. (2025), Figure 6C](https://doi.org/10.1111/1755-0998.14088) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The diamonds mark the closest sequence matches. Placement weights are omitted. The illustration is AI-generated.*
 
-In [Figure 6C](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/study-figure-6.jpg), an rbcL sequence matched three references at **99% identity**. The figure lists *Passiflora odontophylla*, *Passiflora* sp. SH-2010 and *Passiflora edulis*. The red diamonds above mark the three tied matches. The purple circles in the [original figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/study-figure-6.jpg) show support for alternative placements. The alternatives agree on *Passiflora* and leave the species open. [How placement works](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement).
+In [Figure 6C](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/study-figure-6.jpg), an rbcL sequence matched three references at **99% identity**. The figure lists *Passiflora odontophylla*, *Passiflora* sp. SH-2010 and *Passiflora edulis*. The red diamonds above mark the three tied matches. The purple circles in the [original figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/study-figure-6.jpg) show support for alternative placements. The alternatives agree on *Passiflora* and leave the species open. [How placement works](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement).
 
 The nettle-family result invites the same question. The authors suggested *Cecropia* as a possible source. That suggestion is why the illustration shows a *Cecropia* leaf. **Urticaceae** is the family supported by the published summary.
 

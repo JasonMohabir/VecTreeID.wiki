@@ -1,4 +1,4 @@
-Start with one row in `*.samples.tsv`. In the [example table](https://github.com/JasonMohabir/VecTreeID/blob/a6d8584ab75c35086f652487d02d04082b57708e/examples/ITS2/expected.samples.tsv), S01 has 820 input reads, 820 retained reads and one reported ASV. The leading assignment is *Anopheles minimus*, rank `species`, taxon ID `112268`. Because the demo uses a reference sequence as its own query, this is a check on file handling and lookup.
+Start with one row in `*.samples.tsv`. In the [example table](https://github.com/JasonMohabir/VecTreeID/blob/01f9effead3144e05159884d24ef1821b52c2d01/examples/ITS2/expected.samples.tsv), S01 has 820 input reads, 820 retained reads and one reported ASV. The leading assignment is *Anopheles minimus*, rank `species`, taxon ID `112268`. Because the demo uses a reference sequence as its own query, this is a check on file handling and lookup.
 
 ## Trace the evidence
 

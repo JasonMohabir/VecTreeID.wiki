@@ -14,6 +14,13 @@
 - [Phylogenetic placement](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement)
 - [Species and gene histories](https://github.com/JasonMohabir/VecTreeID/wiki/Species-concepts)
 
+**Read length and surveillance**
+
+- [Amplicon information](https://github.com/JasonMohabir/VecTreeID/wiki/Amplicon-information)
+- [Interactive example](https://github.com/JasonMohabir/VecTreeID/wiki/Amplicon-information#try-the-comparison)
+- [Information limits](https://github.com/JasonMohabir/VecTreeID/wiki/Information-limits)
+- [Genomic equity](https://github.com/JasonMohabir/VecTreeID/wiki/Genomic-equity)
+
 **Explore the field study**
 
 - [Field results in one figure](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results)

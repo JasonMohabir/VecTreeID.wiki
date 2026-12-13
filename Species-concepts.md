@@ -4,11 +4,11 @@
 
 Suppose two species differ at several sites in one gene. A short amplicon might fall entirely between those sites. Both species would then match the sequenced bases perfectly. This is a question about **which differences we observed**, even if the species boundaries themselves are clear.
 
-![The sample covers eight identical positions. Two differences between the reference sequences fall outside the fragment.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/fragment.png)
+![The sample covers eight identical positions. Two differences between the reference sequences fall outside the fragment.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/fragment.png)
 
 *Invented sequences. [Watch the comparison](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#what-a-short-fragment-can-miss) and see how it relates to the published mosquito result.*
 
-In [Figure 6A](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/study-figure-6.jpg), the best match was *Culex quinquefasciatus* at 100% identity. The tree still supported several placements within the *Culex pipiens* complex. A more complete account also has to consider the history of that locus. Even an entire gene can have a genealogy that differs from the history of the species.
+In [Figure 6A](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/study-figure-6.jpg), the best match was *Culex quinquefasciatus* at 100% identity. The tree still supported several placements within the *Culex pipiens* complex. A more complete account also has to consider the history of that locus. Even an entire gene can have a genealogy that differs from the history of the species.
 
 ## Three ways to ask the question
 
@@ -28,9 +28,9 @@ That is a reason to use phylogenetic evidence for identification. Species delimi
 
 ## One species history, several gene histories
 
-![A and B are sister species. Their two gene copies enter the older population separately. The copy from A joins C first, giving a different gene tree.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/lineages.gif)
+![A and B are sister species. Their two gene copies enter the older population separately. The copy from A joins C first, giving a different gene tree.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/lineages.gif)
 
-[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/lineages.png) · *Hypothetical example of incomplete lineage sorting.*
+[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/lineages.png) · *Hypothetical example of incomplete lineage sorting.*
 
 Read upward, back in time. The shaded branches follow populations. The colored lines follow single copies of a gene. A dot marks a **coalescence**, the shared ancestral copy of two gene lineages.
 

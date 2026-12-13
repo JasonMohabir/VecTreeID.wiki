@@ -14,7 +14,7 @@ data/
     └── ITS2_seqtab.tsv
 ```
 
-Both files are tab-separated. The [included sample sheet](https://github.com/JasonMohabir/VecTreeID/blob/a6d8584ab75c35086f652487d02d04082b57708e/examples/ITS2/ITS2_seqtab.tsv) and [bimera flags](https://github.com/JasonMohabir/VecTreeID/blob/a6d8584ab75c35086f652487d02d04082b57708e/examples/ITS2/ASVBimeras.txt) demonstrate the format.
+Both files are tab-separated. The [included sample sheet](https://github.com/JasonMohabir/VecTreeID/blob/01f9effead3144e05159884d24ef1821b52c2d01/examples/ITS2/ITS2_seqtab.tsv) and [bimera flags](https://github.com/JasonMohabir/VecTreeID/blob/01f9effead3144e05159884d24ef1821b52c2d01/examples/ITS2/ASVBimeras.txt) demonstrate the format.
 
 | File | Requirements |
 | --- | --- |
@@ -58,7 +58,7 @@ For the biology behind the rules, see [phylogenetic placement](https://github.co
 
 ### Sample outcomes
 
-[Follow a sample through its result files](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results) or compare your demo with [the expected table](https://github.com/JasonMohabir/VecTreeID/blob/a6d8584ab75c35086f652487d02d04082b57708e/examples/ITS2/expected.samples.tsv).
+[Follow a sample through its result files](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results) or compare your demo with [the expected table](https://github.com/JasonMohabir/VecTreeID/blob/01f9effead3144e05159884d24ef1821b52c2d01/examples/ITS2/expected.samples.tsv).
 
 The **sample table** has one row per input ID. Read `reported_asvs` and `assigned_asvs` for the totals. The fields `top_asv`, `top_status`, `taxon_id`, `taxon_name` and `taxon_rank` describe the most abundant reported ASV. In a partially assigned sample, the top ASV may have no label. The HTML report counts a sample as labeled if at least one reported ASV has a label.
 

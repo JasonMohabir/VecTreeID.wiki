@@ -1,8 +1,8 @@
 **Where did the mosquitoes come from?** The survey covered Colombia, Venezuela and Guyana. Guyana contributed **90.2%** of the sample IDs in the supplementary table. That uneven sampling gives Guyana the greatest weight when we combine the three collections.
 
-![Map and COX1 reference tree. Colombia has 120 sample IDs, Venezuela 75 and Guyana 1,793. The table below the map compares the counts for ten selected mosquito labels.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/sampling-phylogeny.png)
+![Map and COX1 reference tree. Colombia has 120 sample IDs, Venezuela 75 and Guyana 1,793. The table below the map compares the counts for ten selected mosquito labels.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/sampling-phylogeny.png)
 
-[Open the map and tree](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/sampling-phylogeny.png) · [Map alone](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/sampling-map.png) · [Download Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC12225702.1/MEN-25-e14088-s001.xlsx)
+[Open the map and tree](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/sampling-phylogeny.png) · [Map alone](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/sampling-map.png) · [Download Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC12225702.1/MEN-25-e14088-s001.xlsx)
 
 The inset locates the three countries within South America. Table S1 gives no coordinates, so the shading cannot tell us which parts of each country the team sampled.
 
@@ -51,6 +51,8 @@ All 1,519 records labeled [*Culex pipiens* complex](https://github.com/JasonMoha
 ## What can the map tell us about a species’ range?
 
 Traps in different habitats or seasons can turn up different mosquitoes, even a short distance apart. Comparing abundance across countries would require information about the collection sites, dates and sampling effort. These records alone cannot establish the limits of a species’ range.
+
+[How can a pooled total hide unequal access?](https://github.com/JasonMohabir/VecTreeID/wiki/Genomic-equity#when-the-average-hides-a-missing-district) A fictional two-district example separates representation in a study from the return of usable results.
 
 ## A closer look at one record
 

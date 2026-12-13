@@ -34,12 +34,12 @@ python -m vectreeid --demo --check
 python -m vectreeid --demo
 ```
 
-![Terminal transcript of the ITS2 demo. Five of eight samples receive at least one assignment. The last two lines give the sample table and report paths.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/demo.gif)
+![Terminal transcript of the ITS2 demo. Five of eight samples receive at least one assignment. The last two lines give the sample table and report paths.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/demo.gif)
 
 The first command checks the inputs and available tools. It should report three retained sequences and five retained samples. The second runs the search and saves results.
 
 * Open `results/demo/demo_ITS2.report.html` in a browser. No server or upload is required.
-* Compare `results/demo/demo_ITS2.samples.tsv` to the [expected eight rows](https://github.com/JasonMohabir/VecTreeID/blob/a6d8584ab75c35086f652487d02d04082b57708e/examples/ITS2/expected.samples.tsv).
+* Compare `results/demo/demo_ITS2.samples.tsv` to the [expected eight rows](https://github.com/JasonMohabir/VecTreeID/blob/01f9effead3144e05159884d24ef1821b52c2d01/examples/ITS2/expected.samples.tsv).
 * Keep the results folder together so the report links continue to work.
 
 If the check fails, start with [troubleshooting](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference#troubleshooting). If the counts match, try the [examples](https://github.com/JasonMohabir/VecTreeID/wiki/Examples) or [bring your own input](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference#input-contract).

@@ -2,9 +2,9 @@ The demo uses fictional sample counts and four sequences from the bundled ITS2 c
 
 ## Get the files
 
-Install [Conda](https://docs.conda.io/projects/conda/en/stable/user-guide/install/index.html). Use a macOS or Linux terminal. Download the [0.2.1 ZIP](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.1/VecTreeID-0.2.1.zip), extract it and open the `VecTreeID` folder in your terminal. Keep the package, examples and databases together.
+Install [Conda](https://docs.conda.io/projects/conda/en/stable/user-guide/install/index.html). Use a macOS or Linux terminal. Download the [0.2.2 ZIP](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.2/VecTreeID-0.2.2.zip), extract it and open the `VecTreeID` folder in your terminal. Keep the package, examples and databases together.
 
-The ZIP contains the released software. The [online field guide](https://github.com/JasonMohabir/VecTreeID/wiki) includes newer figures. The report preview shows the current main branch. The release uses an earlier layout.
+The ZIP includes the [field guide](https://github.com/JasonMohabir/VecTreeID/wiki/Home), references, tests and an example. To verify the download, save [SHA256SUMS](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.2/SHA256SUMS) beside the ZIP and run `shasum -a 256 -c SHA256SUMS` in that folder. The result should end in `OK`.
 
 ### Clone the repository
 
@@ -25,7 +25,7 @@ conda activate VecTreeID
 python -m vectreeid --version
 ```
 
-In a new terminal, return to the project folder and run `conda activate VecTreeID` again. The published ZIP should print `VecTreeID extension 0.2.1`.
+In a new terminal, return to the project folder and run `conda activate VecTreeID` again. The published ZIP should print `VecTreeID extension 0.2.2`.
 
 ## Check and run
 
@@ -34,12 +34,12 @@ python -m vectreeid --demo --check
 python -m vectreeid --demo
 ```
 
-![Terminal transcript of the ITS2 demo. Five of eight samples receive at least one assignment. The last two lines give the sample table and report paths.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/85d053b02121a9f13d896220987e0031a9124611/docs/demo.gif)
+![Terminal transcript of the ITS2 demo. Five of eight samples receive at least one assignment. The last two lines give the sample table and report paths.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/demo.gif)
 
 The first command checks the inputs and available tools. It should report three retained sequences and five retained samples. The second runs the search and saves results.
 
 * Open `results/demo/demo_ITS2.report.html` in a browser. No server or upload is required.
-* Compare `results/demo/demo_ITS2.samples.tsv` to the [expected eight rows](https://github.com/JasonMohabir/VecTreeID/blob/main/examples/ITS2/expected.samples.tsv).
+* Compare `results/demo/demo_ITS2.samples.tsv` to the [expected eight rows](https://github.com/JasonMohabir/VecTreeID/blob/a6d8584ab75c35086f652487d02d04082b57708e/examples/ITS2/expected.samples.tsv).
 * Keep the results folder together so the report links continue to work.
 
 If the check fails, start with [troubleshooting](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference#troubleshooting). If the counts match, try the [examples](https://github.com/JasonMohabir/VecTreeID/wiki/Examples) or [bring your own input](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference#input-contract).

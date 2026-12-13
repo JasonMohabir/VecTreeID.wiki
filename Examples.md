@@ -8,9 +8,9 @@ python -m vectreeid --demo
 
 Open `results/demo/demo_ITS2.report.html`. Search for `S05`, clear the search, then choose **Assigned**. Five rows remain. Switch back to **All outcomes**.
 
-![The offline report filters eight rows by sample ID and assignment status.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/report.gif)
+![The offline report filters eight rows by sample ID and assignment status.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/report.gif)
 
-[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/report.png) · [All eight rows](https://github.com/JasonMohabir/VecTreeID/blob/main/examples/ITS2/expected.samples.tsv)
+[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/report.png) · [All eight rows](https://github.com/JasonMohabir/VecTreeID/blob/a6d8584ab75c35086f652487d02d04082b57708e/examples/ITS2/expected.samples.tsv)
 
 | ID | Input reads | What happened |
 | --- | ---: | --- |
@@ -57,4 +57,4 @@ S06 384 no_eligible_asvs
 S07 0 no_reads
 ```
 
-For the example inputs, see [counts](https://github.com/JasonMohabir/VecTreeID/blob/main/examples/ITS2/ITS2_seqtab.tsv) and [bimera flags](https://github.com/JasonMohabir/VecTreeID/blob/main/examples/ITS2/ASVBimeras.txt). Next, [read a result](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results).
+For the example inputs, see [counts](https://github.com/JasonMohabir/VecTreeID/blob/a6d8584ab75c35086f652487d02d04082b57708e/examples/ITS2/ITS2_seqtab.tsv) and [bimera flags](https://github.com/JasonMohabir/VecTreeID/blob/a6d8584ab75c35086f652487d02d04082b57708e/examples/ITS2/ASVBimeras.txt). Next, [read a result](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results).

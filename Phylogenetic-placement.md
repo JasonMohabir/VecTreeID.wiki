@@ -4,9 +4,9 @@ A perfect match can leave several branches plausible. The [fragment you sequence
 
 A mosquito sequence matched a *Culex quinquefasciatus* reference perfectly. A plant sequence matched **three** passionflower references equally well. In both cases, the tree helped the authors decide how precise a name the evidence could support.
 
-![Three reference phylogenies. The COX1 top hit at 100% identity resolved to the Culex pipiens complex, the cytb hit at 98% to the genus Gallus and three rbcL hits at 99% to the genus Passiflora.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/field-phylogenies.png)
+![Three reference phylogenies. The COX1 top hit at 100% identity resolved to the Culex pipiens complex, the cytb hit at 98% to the genus Gallus and three rbcL hits at 99% to the genus Passiflora.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/field-phylogenies.png)
 
-[Open the full-resolution comparison](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/field-phylogenies.png) · [See placement weights in the published figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/7386537e0d119ba99c270e22e10347452131818a/docs/study-figure-6.jpg)
+[Open the full-resolution comparison](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/field-phylogenies.png) · [See placement weights in the published figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/study-figure-6.jpg)
 
 **How to read the trees.** Each tip represents a named reference sequence. The red diamonds mark the closest sequence matches. The green labels give the authors’ assignments using the full reference trees. The percentages describe identity over the aligned sequence. They cannot tell us the probability that a species name is correct.
 
@@ -18,9 +18,9 @@ A mosquito sequence matched a *Culex quinquefasciatus* reference perfectly. A pl
 
 ## Read the tree
 
-![One query is tested on A and B. The two retained branches have relative weights of 0.58 and 0.42. Their shared taxonomic label is Complex AB.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/85d053b02121a9f13d896220987e0031a9124611/docs/placement.gif)
+![One query is tested on A and B. The two retained branches have relative weights of 0.58 and 0.42. Their shared taxonomic label is Complex AB.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/placement.gif)
 
-[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/85d053b02121a9f13d896220987e0031a9124611/docs/placement.png) · *Invented example. The weights are for teaching.*
+[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/placement.png) · *Invented example. The weights are for teaching.*
 
 1. **Start at the tips.** A, B and C are named reference sequences. A and B belong to the same species complex. The node where their branches meet represents their common ancestor.
 2. **Try the query on different branches.** The query is one unknown sequence. Placement evaluates alternative attachment points while leaving relationships among references fixed. Each point in the animation is a different hypothesis about that same query.
@@ -41,7 +41,7 @@ These weights depend on the alignment, reference tree and model. If a close rela
 
 ## How VecTreeID turns edges into a name
 
-In bundled COX1 runs, EPA-ng returns a filtered set of placements. Version 0.2.1 requests cumulative weight 0.99 and caps the output at 50 placements. Filtering and the cap can leave less weight in the file. **0.99 is a retention setting. It gives no guarantee of 99% species accuracy.**
+In bundled COX1 runs, EPA-ng returns a filtered set of placements. The bundled configuration requests cumulative weight 0.99 and caps the output at 50 placements. Filtering and the cap can leave less weight in the file. **0.99 is a retention setting. It gives no guarantee of 99% species accuracy.**
 
 For each returned edge, VecTreeID collects the reference tips below that edge. An internal edge can contribute several tips even if it is the only retained placement. The program looks up their taxonomic lineages and reports the deepest entry they share. This is a taxonomic summary of the retained tips. The monophyly check is reported separately.
 

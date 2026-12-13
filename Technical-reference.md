@@ -14,7 +14,7 @@ data/
     └── ITS2_seqtab.tsv
 ```
 
-Both files are tab-separated. The [included sample sheet](https://github.com/JasonMohabir/VecTreeID/blob/main/examples/ITS2/ITS2_seqtab.tsv) and [bimera flags](https://github.com/JasonMohabir/VecTreeID/blob/main/examples/ITS2/ASVBimeras.txt) demonstrate the format.
+Both files are tab-separated. The [included sample sheet](https://github.com/JasonMohabir/VecTreeID/blob/a6d8584ab75c35086f652487d02d04082b57708e/examples/ITS2/ITS2_seqtab.tsv) and [bimera flags](https://github.com/JasonMohabir/VecTreeID/blob/a6d8584ab75c35086f652487d02d04082b57708e/examples/ITS2/ASVBimeras.txt) demonstrate the format.
 
 | File | Requirements |
 | --- | --- |
@@ -58,7 +58,7 @@ For the biology behind the rules, see [phylogenetic placement](https://github.co
 
 ### Sample outcomes
 
-[Follow a sample through its result files](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results) or compare your demo with [the expected table](https://github.com/JasonMohabir/VecTreeID/blob/main/examples/ITS2/expected.samples.tsv).
+[Follow a sample through its result files](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results) or compare your demo with [the expected table](https://github.com/JasonMohabir/VecTreeID/blob/a6d8584ab75c35086f652487d02d04082b57708e/examples/ITS2/expected.samples.tsv).
 
 The **sample table** has one row per input ID. Read `reported_asvs` and `assigned_asvs` for the totals. The fields `top_asv`, `top_status`, `taxon_id`, `taxon_name` and `taxon_rank` describe the most abundant reported ASV. In a partially assigned sample, the top ASV may have no label. The HTML report counts a sample as labeled if at least one reported ASV has a label.
 
@@ -101,7 +101,7 @@ For an existing installation, supply a trusted `--taxonomy_dictionary_path` and 
 | Create a new alignment and placement | `--run_msa --reference_msa PATH --run_tree --reference_tree PATH` |
 | Place using an existing alignment | `--run_tree --reference_tree PATH` |
 
-With explicit resources, omitting a stage flag requests its saved output. Use the same inputs, names, references and settings. Saved matches use `<name>_<marker>.blastn`. Version 0.2.1 records separate checksums for the query IDs and sequences used at the search and placement stages. A change to counts alone can reuse saved results if the stage receives the same queries. For older run records without these checksums, the original input files must match. Placements use `<name>_<marker>.epa_result.jplace` with a fallback to the original `epa_result.jplace`. Older caches without a run record have limited provenance. Regenerate them whenever their origin is uncertain.
+With explicit resources, omitting a stage flag requests its saved output. Use the same inputs, names, references and settings. Saved matches use `<name>_<marker>.blastn`. VecTreeID records separate checksums for the query IDs and sequences used at the search and placement stages. A change to counts alone can reuse saved results if the stage receives the same queries. For older run records without these checksums, the original input files must match. Placements use `<name>_<marker>.epa_result.jplace` with a fallback to the original `epa_result.jplace`. Older caches without a run record have limited provenance. Regenerate them whenever their origin is uncertain.
 
 ### Changes for downstream scripts
 
@@ -151,6 +151,6 @@ This extension builds on [Broad Institute VecTreeID at b95c0bb](https://github.c
 
 Run `python -m unittest discover -s tests -v` in the activated environment. Tests cover input parsing, exclusions, exact ranking, ties, missing dictionary entries, cached-file integrity, failed reruns, the demo, and real invocations of BLAST, MAFFT and EPA-ng with fictional fixtures.
 
-The [automated test run](https://github.com/JasonMohabir/VecTreeID/actions/workflows/tests.yml) checks a clean Linux installation. The demo test compares all eight rows to the expected table, including unassigned samples.
+The [automated tests](https://github.com/JasonMohabir/VecTreeID/actions/workflows/tests.yml) build one ZIP and verify its checksum on Linux and Apple Silicon macOS. Each runner installs from the extracted archive in a fresh environment. The demo test compares all eight rows to the expected table, including unassigned samples.
 
 Catalog self-checks verify that known entries can be read and assigned. Independent labeled samples are needed to measure accuracy and assess the effect of missing or ambiguous references.

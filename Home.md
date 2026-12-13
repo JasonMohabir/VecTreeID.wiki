@@ -1,17 +1,17 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/brand/vectreeid-dark.png">
-  <img alt="VecTreeID" src="https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/brand/vectreeid.png" width="317">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/brand/vectreeid-dark.png">
+  <img alt="VecTreeID" src="https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/brand/vectreeid.png" width="317">
 </picture>
 
 ## A field guide to DNA barcodes
 
-[Quick start](https://github.com/JasonMohabir/VecTreeID/wiki/Getting-started) · [Read a report](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results) · [Field results](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results) · [Sampling map and mosquito tree](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography)
+[Download v0.2.2 (.zip)](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.2/VecTreeID-0.2.2.zip) · [Quick start](https://github.com/JasonMohabir/VecTreeID/wiki/Getting-started) · [Read a report](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results) · [Field results](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results) · [Sampling map](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography)
 
 **What does a perfect match tell us?** It tells us that every aligned base agrees. To name a species, we also need to know whether that stretch of DNA separates it from its closest relatives.
 
-![In an invented alignment, species A and B differ on either side of the sequenced fragment. Both match all eight sample bases.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/fragment.gif)
+![In an invented alignment, species A and B differ on either side of the sequenced fragment. Both match all eight sample bases.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/fragment.gif)
 
-[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/fragment.png) · *The sequences and fragment length are invented for illustration.*
+[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/fragment.png) · *The sequences and fragment length are invented for illustration.*
 
 In [Figure 6A of the study](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#read-figure-6a-from-right-to-left), the closest COX1 match was *Culex quinquefasciatus* at 100% identity. Several placements remained plausible. The researchers could identify **the *Culex pipiens* complex** while the species remained uncertain.
 

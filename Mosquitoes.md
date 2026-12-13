@@ -6,9 +6,9 @@
 
 A **locus** is a region of the genome. An **amplicon** is the stretch of DNA copied for sequencing. When an amplicon covers only part of a gene, some differences between species may lie outside it.
 
-![In an invented alignment, species A and B differ on either side of the sequenced fragment. Both match all eight sample bases.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/fragment.gif)
+![In an invented alignment, species A and B differ on either side of the sequenced fragment. Both match all eight sample bases.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/fragment.gif)
 
-[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/fragment.png) · *The sequences and fragment length are invented for illustration.*
+[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/fragment.png) · *The sequences and fragment length are invented for illustration.*
 
 Count the eight green positions. The sample matches both references at all eight, giving **8/8 = 100% identity** to each. The two red positions distinguish the references, but neither was sequenced in the sample. From the green positions alone, either species could explain the data.
 
@@ -24,9 +24,9 @@ Closely related species can inherit the same sequence from a common ancestor or 
 
 ## Read Figure 6A from right to left
 
-![Original Figure 6. A Culex top hit resolves to a complex, a chicken hit to the genus Gallus, and three plant matches to the genus Passiflora.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/7386537e0d119ba99c270e22e10347452131818a/docs/study-figure-6.jpg)
+![Original Figure 6. A Culex top hit resolves to a complex, a chicken hit to the genus Gallus, and three plant matches to the genus Passiflora.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/study-figure-6.jpg)
 
-*Figure 6 from [Lima-Cordón et al. (2025)](https://doi.org/10.1111/1755-0998.14088), reproduced unchanged under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Open the figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/7386537e0d119ba99c270e22e10347452131818a/docs/study-figure-6.jpg).*
+*Figure 6 from [Lima-Cordón et al. (2025)](https://doi.org/10.1111/1755-0998.14088), reproduced unchanged under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Open the figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/study-figure-6.jpg).*
 
 1. **Start in the green box.** BLAST reports 100% identity across the alignment. This measures agreement between two strings over the region compared. Other species can carry the same sequence.
 2. **Follow the green arrow.** It marks one top reference. Read the neighboring tips. Several carry different names within the *Culex pipiens* complex.
@@ -51,13 +51,13 @@ In panel B, adding the word *gallus* would turn a genus claim into a species cla
 
 The authors studied mosquitoes from Colombia, Guyana and Venezuela. The three large categories shown below come from [§3.5 and Figure 5A](https://doi.org/10.1111/1755-0998.14088). The first combines closely related taxa. The next two are species labels.
 
-![Selected assignments. Culex pipiens complex 1,533, Anopheles darlingi 210 and Aedes aegypti 8.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/85d053b02121a9f13d896220987e0031a9124611/docs/mosquitoes.jpg)
+![Selected assignments. Culex pipiens complex 1,533, Anopheles darlingi 210 and Aedes aegypti 8.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/mosquitoes.jpg)
 
 The [sampling map and country comparison](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) show how often the *Anopheles darlingi* label appears in each of the three collections.
 
 The study also reports 17 other anophelines, including *Anopheles marajoara*, *A. costai*, *A. intermedius*, *A. konderi*, *A. nuneztovari* and *A. triannulatus*. These are the names used in the article. A drawing of a representative mosquito cannot resolve the differences between these taxa.
 
-![Representatives of Aedeomyia, Coquillettidia, Mansonia and Culex, four genera in the study’s other mosquito records.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/85d053b02121a9f13d896220987e0031a9124611/docs/genera.jpg)
+![Representatives of Aedeomyia, Coquillettidia, Mansonia and Culex, four genera in the study’s other mosquito records.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/genera.jpg)
 
 *Original AI-generated illustrations for this guide. The drawings represent groups, are not to scale and should not be used as identification keys. [Count and naming notes](https://github.com/JasonMohabir/VecTreeID/wiki/Study-notes).*
 

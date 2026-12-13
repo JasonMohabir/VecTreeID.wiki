@@ -1,1 +1,1 @@
-Extension developed by Jason T. Mohabir · [Source](https://github.com/JasonMohabir/VecTreeID) · [Version 0.2.1](https://github.com/JasonMohabir/VecTreeID/releases/tag/v0.2.1) · [Study](https://doi.org/10.1111/1755-0998.14088)
+Extension developed by Jason T. Mohabir · [Source](https://github.com/JasonMohabir/VecTreeID) · [Latest release](https://github.com/JasonMohabir/VecTreeID/releases/latest) · [Study](https://doi.org/10.1111/1755-0998.14088)

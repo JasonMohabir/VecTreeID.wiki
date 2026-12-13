@@ -6,7 +6,7 @@ In [§3.5 of the VecTreeID paper](https://doi.org/10.1111/1755-0998.14088), the 
 
 ## Four wild mammals
 
-![Capybara, southern pudu, male red brocket deer with two short spike antlers, and Central American agouti. The southern pudu label requires geographic verification.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/136d932fedf033f0249e8cd5a490dc7662c1903e/docs/wildlife.jpg)
+![Capybara, southern pudu, male red brocket deer with two short spike antlers, and Central American agouti. The southern pudu label requires geographic verification.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/wildlife.jpg)
 
 The species names below come from the **article text**. Figure 5C uses broader groups. The drawings illustrate the reported names. They are neither vouchers nor independent evidence of an animal's presence.
 
@@ -25,7 +25,7 @@ For a regional species list, retain **Cervidae** and preserve *Pudu puda* in a s
 
 ## Humans, domestic animals and other wildlife
 
-![Human Homo sapiens, chicken Gallus, dog Canis, cattle Bos, pig Sus, rat Rattus, cat Felis, deer Cervidae and sheath-tailed bat Emballonuridae.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/85d053b02121a9f13d896220987e0031a9124611/docs/hosts.jpg)
+![Human Homo sapiens, chicken Gallus, dog Canis, cattle Bos, pig Sus, rat Rattus, cat Felis, deer Cervidae and sheath-tailed bat Emballonuridae.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/a6d8584ab75c35086f652487d02d04082b57708e/docs/hosts.jpg)
 
 *AI-generated field-guide illustrations. Sizes are independent. A pictured animal is one representative of the label shown.*
 

@@ -1,28 +1,38 @@
-**What can one mosquito tell us?** In Guyana, a mosquito assigned to the *Culex pipiens* complex [carried both human and passionflower DNA](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA). Each part of that observation comes from a different comparison.
+**What can one mosquito tell us?** The researchers used the mosquito’s own DNA to identify [specimen `mosquito-160` from Guyana](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA) as a member of the *Culex pipiens* complex. Human and passionflower DNA in the same specimen offered clues about what it may have fed on.
 
-[Open the full-resolution figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/field-results.png) · [Map and mosquito tree](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) · [Three field phylogenies](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement#three-barcodes-from-the-field) · [Read the paper](https://doi.org/10.1111/1755-0998.14088) · [Check the counts](https://github.com/JasonMohabir/VecTreeID/wiki/Study-notes#which-counts-are-used-here)
+Across the study, the number of mosquitoes examined varied with the question.
 
-![VecTreeID field findings in Colombia, Guyana and Venezuela. Of 1,986 mosquitoes, 1,966 received a taxonomic assignment. Vertebrate DNA occurred in 337 of 897 tested and plant DNA in 72 of 549. The panels below explain the different groups and measures.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/field-results.png)
+| Question | Mosquitoes examined | Mosquitoes with that result |
+| --- | ---: | ---: |
+| Could the researchers assign a taxonomic name at any level? | 1,986 | **1,966 (99.0%)** |
+| Did they detect vertebrate DNA? | 897 | **337 (37.6%)** |
+| Did they detect plant DNA? | 549 | **72 (13.1%)** |
+
+The rows overlap. A specimen like `mosquito-160` can contribute to all three.
+
+[Open the full-resolution figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/03a0db5ced6c4dc8f23cdffc6413d02cfb042ae5/docs/field-results.png) · [Map and mosquito tree](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) · [Three field phylogenies](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement#three-barcodes-from-the-field) · [Read the paper](https://doi.org/10.1111/1755-0998.14088) · [Check the counts](https://github.com/JasonMohabir/VecTreeID/wiki/Study-notes#which-counts-are-used-here)
+
+![VecTreeID field findings in Colombia, Guyana and Venezuela. Of 1,986 mosquitoes, 1,966 received a taxonomic assignment. Vertebrate DNA occurred in 337 of 897 tested and plant DNA in 72 of 549. The panels below explain the different groups and measures.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/03a0db5ced6c4dc8f23cdffc6413d02cfb042ae5/docs/field-results.png)
 
 *The results come from [Lima-Cordón et al. (2025), §3.5 and Figures 5–6](https://doi.org/10.1111/1755-0998.14088). The illustrations are AI-generated, drawn at independent scales and intended as examples of the reported groups.*
 
 ## Read the four panels
 
-**A · Mosquito identity.** The authors assigned 99% of specimens to a taxonomic group. That includes assignments above species level. A COX1 fragment matched *Culex quinquefasciatus* perfectly. [The fragment left several branches plausible](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#what-the-culex-result-means), so the authors reported the *Culex pipiens* complex. The illustration shows selected groups. The results text also lists 17 other anophelines and four mosquitoes from the genera *Aedeomyia*, *Coquillettidia*, *Mansonia* and *Culex*.
+**A · Mosquito identity.** The 99% includes mosquitoes identified only to a broader group. For example, one COX1 fragment matched *Culex quinquefasciatus* perfectly. [Several branches of the tree still fit](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#what-the-culex-result-means), so the authors reported the *Culex pipiens* complex, a group of closely related species. The illustration shows selected groups. The results text also lists 17 other anophelines and four mosquitoes from the genera *Aedeomyia*, *Coquillettidia*, *Mansonia* and *Culex*.
 
-**B · Vertebrate DNA.** Follow one column down the [cytb and 16S table](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S). In the *Culex pipiens* complex the authors reported 138 human detections by cytb and 100 by 16S. A specimen can contribute to both counts. Human DNA was the most frequent vertebrate signal.
+**B · Vertebrate DNA.** Human DNA was the most frequent vertebrate finding. In the *Culex pipiens* complex, the authors reported 138 human detections with cytb and 100 with 16S. [These two DNA markers](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S) can pick up the same host in the same mosquito.
 
-**C · Wild mammals.** The paper also names capybara, agouti and two deer among signals from other mosquito taxa. The [animal guide](https://github.com/JasonMohabir/VecTreeID/wiki/Blood-meals) explains why the southern pudu label requires particular caution.
+**C · Wild mammals.** Among other mosquito groups, the paper reports DNA matches to capybara, agouti and two deer species. The [animal guide](https://github.com/JasonMohabir/VecTreeID/wiki/Blood-meals) explains why one of the deer names, the southern pudu, is surprising in this region.
 
-**D · Plant DNA.** Urticaceae was the most frequent plant family. A 99% match left several passionflower species plausible. [Explore the plant records](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA) and see why rbcL can identify a genus even when it cannot resolve a species.
+**D · Plant DNA.** Urticaceae, the nettle family, was the most frequent plant family. In one [passionflower example](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA), three references tied at 99% identity. All three pointed to the same genus, *Passiflora*. The species remained uncertain.
 
 ## Where did the samples come from?
 
-![The COX1 tree shows ten selected reference taxa next to counts of matching Table S1 labels from Colombia, Venezuela and Guyana. Anopheles darlingi occurs in all three collections.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/sampling-phylogeny.png)
+![The COX1 tree shows ten selected reference taxa next to counts of matching Table S1 labels from Colombia, Venezuela and Guyana. Anopheles darlingi occurs in all three collections.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/03a0db5ced6c4dc8f23cdffc6413d02cfb042ae5/docs/sampling-phylogeny.png)
 
-The tree shows how ten selected COX1 references branch. The numbers beside them count exact matches to species names in Table S1. [Check the reference IDs and read the counts](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography#how-to-read-the-mosquito-tree).
+The branches show relationships among ten selected COX1 reference sequences. [The numbers beside each name](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography#how-to-read-the-mosquito-tree) count sample IDs with that exact label in the supplementary workbook, Table S1.
 
-Guyana contributed **90.2% of the sample IDs** in Table S1. The workbook records *Anopheles darlingi* in all three countries. [Explore the biogeography of the samples](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) to compare the collections and see why the workbook’s 1,988 IDs and the article’s 1,986 mosquitoes are counted separately.
+Guyana contributed **90.2% of the sample IDs**. *Anopheles darlingi* appears in all three countries. [Compare the collections](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) and see why we count the workbook’s 1,988 IDs separately from the article’s 1,986 mosquitoes.
 
 ## Two other field observations
 
@@ -31,12 +41,12 @@ Guyana contributed **90.2% of the sample IDs** in Table S1. The workbook records
 
 ## Original field results
 
-![Published Figure 5. Panel A shows the mosquito assignments, B the reported genotypes and C the vertebrate and plant detections by marker.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/01f9effead3144e05159884d24ef1821b52c2d01/docs/study-figure-5.jpg)
+![Published Figure 5. Panel A shows the mosquito assignments, B the reported genotypes and C the vertebrate and plant detections by marker.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/03a0db5ced6c4dc8f23cdffc6413d02cfb042ae5/docs/study-figure-5.jpg)
 
 *Figure 5 from [Lima-Cordón et al. (2025)](https://doi.org/10.1111/1755-0998.14088), reproduced unchanged under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [See the notes on totals](https://github.com/JasonMohabir/VecTreeID/wiki/Study-notes#a-note-on-the-supplementary-data).*
 
 ## What the software covers
 
-These findings come from the multigene study. The [downloadable extension](https://github.com/JasonMohabir/VecTreeID/wiki/Getting-started) bundles COX1 and ITS2 for mosquito identification. The included eight-sample demo uses fictional counts and cannot reproduce the field survey.
+The [downloadable extension](https://github.com/JasonMohabir/VecTreeID/wiki/Getting-started) supports mosquito identification with COX1 and ITS2. The authors used additional markers for the vertebrate and plant findings described here. The eight-sample demo uses fictional counts to illustrate the software.
 
 [Wiki overview](https://github.com/JasonMohabir/VecTreeID/wiki/Home) · [Study notes and citation](https://github.com/JasonMohabir/VecTreeID/wiki/Study-notes)

@@ -4,9 +4,9 @@
 
 ## Read Figure 6A from right to left
 
-![Original Figure 6. A Culex top hit resolves to a complex, a chicken hit to the genus Gallus, and three plant matches to the genus Passiflora.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/85d053b02121a9f13d896220987e0031a9124611/docs/study-figure-6.jpg)
+![Original Figure 6. A Culex top hit resolves to a complex, a chicken hit to the genus Gallus, and three plant matches to the genus Passiflora.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/7386537e0d119ba99c270e22e10347452131818a/docs/study-figure-6.jpg)
 
-*Figure 6 from [Lima-Cordón et al. (2025)](https://doi.org/10.1111/1755-0998.14088), reproduced unchanged under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Open the figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/85d053b02121a9f13d896220987e0031a9124611/docs/study-figure-6.jpg).*
+*Figure 6 from [Lima-Cordón et al. (2025)](https://doi.org/10.1111/1755-0998.14088), reproduced unchanged under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Open the figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/7386537e0d119ba99c270e22e10347452131818a/docs/study-figure-6.jpg).*
 
 1. **Start in the green box.** BLAST reports 100% identity across the alignment. This measures agreement between two strings over the region compared. Other species can carry the same sequence.
 2. **Follow the green arrow.** It marks one top reference. Read the neighboring tips. Several carry different names within the *Culex pipiens* complex.
@@ -22,6 +22,8 @@
 | C · rbcL | Which plant? | Three *Passiflora* hits, 99% | *Passiflora*, genus |
 
 In panel B, adding the word *gallus* would turn a genus claim into a species claim. Panel C has several competing top hits. In both cases the broader label preserves the agreement among the alternatives.
+
+[Look up the cytb and 16S counts](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S) · [Explore the rbcL plant labels](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA)
 
 ## What was found in the field?
 

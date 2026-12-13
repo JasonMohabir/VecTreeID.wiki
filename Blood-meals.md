@@ -35,8 +35,10 @@ Two especially interesting 16S records in *Anopheles darlingi* were reported at 
 
 ## Why two markers tell different stories
 
+[See the host counts for cytb and 16S](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S) · [Compare all field results](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results)
+
 In the *Culex pipiens* complex, cytb picked up *Gallus* and 16S picked up *Canis*. Both markers recovered human signals. Counting every marker hit as a separate meal could count a mosquito twice. A host preference claim would also require evidence about which hosts were available and how readily the markers detect them.
 
-The authors separately reported plant signals in **72 of 549** mosquitoes examined with rbcL. A plant sequence can identify a plant association while leaving the particular tissue or feeding event uncertain. [Figure 6C](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#three-placements-from-the-paper) illustrates a *Passiflora* assignment.
+The authors separately reported [plant signals](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA) in **72 of 549** mosquitoes examined with rbcL. A plant sequence can identify a plant association while leaving the particular tissue or feeding event uncertain. [Figure 6C](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#three-placements-from-the-paper) illustrates a *Passiflora* assignment.
 
 [Study notes and limitations](https://github.com/JasonMohabir/VecTreeID/wiki/Study-notes) · [Mosquito identifications](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes) · [How the tree affects a name](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement)

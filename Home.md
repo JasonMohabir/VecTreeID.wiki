@@ -1,14 +1,16 @@
 ## VecTreeID · A field guide to DNA barcodes
 
-[Field results in one figure](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results) · [Sampling map](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) · [Blood meals by marker](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S) · [Plant DNA](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA)
+[Field results in one figure](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results) · [Map and mosquito tree](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) · [Blood meals by marker](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S) · [Plant DNA](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA)
 
 **How can a barcode match a mosquito perfectly and still leave its species uncertain?**
 
 In Figure 6A of [Lima-Cordón et al. (2025)](https://doi.org/10.1111/1755-0998.14088), a short COX1 sequence matched *Culex quinquefasciatus* at every aligned position. Several branches of the reference tree could explain that sequence. The researchers reported the *Culex pipiens* complex.
 
-![Selected mosquito assignments in Figure 5A. The study reports 1,533 Culex pipiens complex, 210 Anopheles darlingi and 8 Aedes aegypti.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/85d053b02121a9f13d896220987e0031a9124611/docs/mosquitoes.jpg)
+![The COX1 tree shows Culex pipiens and Culex quinquefasciatus references interspersed. A 100% match led to a Culex pipiens complex assignment.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/4657900867990aac4b68e42d9ac2e9464aa66607/docs/culex-tree.png)
 
-*Selected field results. The AI-generated drawings illustrate the groups. [How to read these counts](https://github.com/JasonMohabir/VecTreeID/wiki/Study-notes#which-counts-are-used-here).*
+*Selected branches redrawn from [Lima-Cordón et al. (2025), Figure 6A](https://doi.org/10.1111/1755-0998.14088) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The diamond marks the closest sequence match. Placement weights are omitted. The illustration is AI-generated.*
+
+[Compare all three field phylogenies](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement#three-barcodes-from-the-field) · [See the mosquito counts](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#what-was-found-in-the-field)
 
 ## Use the software
 

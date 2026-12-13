@@ -1,5 +1,21 @@
 Suppose a barcode fits two branches of a tree almost equally well. The better scoring branch tells you where the sequence fits best. The other branch tells you how specific a name you can defend.
 
+## Three barcodes from the field
+
+A mosquito sequence matched a *Culex quinquefasciatus* reference perfectly. A plant sequence matched **three** passionflower references equally well. In both cases, the tree helped the authors decide how precise a name the evidence could support.
+
+![Three reference phylogenies. The COX1 top hit at 100% identity resolved to the Culex pipiens complex, the cytb hit at 98% to the genus Gallus and three rbcL hits at 99% to the genus Passiflora.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/4657900867990aac4b68e42d9ac2e9464aa66607/docs/field-phylogenies.png)
+
+[Open the full-resolution comparison](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/4657900867990aac4b68e42d9ac2e9464aa66607/docs/field-phylogenies.png) · [See placement weights in the published figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/7386537e0d119ba99c270e22e10347452131818a/docs/study-figure-6.jpg)
+
+**How to read the trees.** Each tip represents a named reference sequence. The red diamonds mark the closest sequence matches. The green labels give the authors’ assignments using the full reference trees. The percentages describe identity over the aligned sequence. They cannot tell us the probability that a species name is correct.
+
+- **Mosquito.** Find the two tips labeled *Culex quinquefasciatus*. The lower one shares its nearest fork in this view with a *Culex pipiens* reference. The authors retained the [species complex](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes).
+- **Blood meal.** The closest chicken match shares the genus *Gallus* with *G. sonneratii*. [The blood-meal result](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S#how-specific-is-the-chicken-identification) stops at that genus.
+- **Plant.** Three red diamonds mark the tie. Each reference belongs to [*Passiflora*](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA#can-we-name-the-flower), so the genus is clear even though the species remains open.
+
+*Adapted from [Lima-Cordón et al. (2025), Figure 6A–C](https://doi.org/10.1111/1755-0998.14088) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each tree retains four selected tips. The redraw omits branch lengths and placement weights. The three examples concern separate sequences. The illustrations are AI-generated.*
+
 ## Read the tree
 
 ![One query is tested on A and B. The two retained branches have relative weights of 0.58 and 0.42. Their shared taxonomic label is Complex AB.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/85d053b02121a9f13d896220987e0031a9124611/docs/placement.gif)

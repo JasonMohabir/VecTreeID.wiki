@@ -12,9 +12,10 @@
 
 - [Mosquito identifications](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes)
 - [Phylogenetic placement](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement)
+- [Three field phylogenies](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement#three-barcodes-from-the-field)
 - [Species concepts](https://github.com/JasonMohabir/VecTreeID/wiki/Species-concepts)
 - [Field results in one figure](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results)
-- [Sampling map and biogeography](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography)
+- [Sampling map and mosquito tree](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography)
 - [Vertebrate field guide](https://github.com/JasonMohabir/VecTreeID/wiki/Blood-meals)
 - [Blood meals by marker](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S)
 - [Plant DNA and rbcL](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA)

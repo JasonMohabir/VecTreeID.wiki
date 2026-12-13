@@ -1,36 +1,48 @@
-## VecTreeID · A field guide to DNA barcodes
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/brand/vectreeid-dark.png">
+  <img alt="VecTreeID" src="https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/brand/vectreeid.png" width="317">
+</picture>
 
-[Field results in one figure](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results) · [Map and mosquito tree](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) · [Blood meals by marker](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S) · [Plant DNA](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA)
+## A field guide to DNA barcodes
 
-**How can a barcode match a mosquito perfectly and still leave its species uncertain?**
+[Quick start](https://github.com/JasonMohabir/VecTreeID/wiki/Getting-started) · [Read a report](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results) · [Field results](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results) · [Sampling map and mosquito tree](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography)
 
-In Figure 6A of [Lima-Cordón et al. (2025)](https://doi.org/10.1111/1755-0998.14088), a short COX1 sequence matched *Culex quinquefasciatus* at every aligned position. Several branches of the reference tree could explain that sequence. The researchers reported the *Culex pipiens* complex.
+**What does a perfect match tell us?** It tells us that every aligned base agrees. To name a species, we also need to know whether that stretch of DNA separates it from its closest relatives.
 
-![The COX1 tree shows Culex pipiens and Culex quinquefasciatus references interspersed. A 100% match led to a Culex pipiens complex assignment.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/4657900867990aac4b68e42d9ac2e9464aa66607/docs/culex-tree.png)
+![In an invented alignment, species A and B differ on either side of the sequenced fragment. Both match all eight sample bases.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/fragment.gif)
 
-*Selected branches redrawn from [Lima-Cordón et al. (2025), Figure 6A](https://doi.org/10.1111/1755-0998.14088) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The diamond marks the closest sequence match. Placement weights are omitted. The illustration is AI-generated.*
+[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/fragment.png) · *The sequences and fragment length are invented for illustration.*
 
-[Compare all three field phylogenies](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement#three-barcodes-from-the-field) · [See the mosquito counts](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#what-was-found-in-the-field)
+In [Figure 6A of the study](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#read-figure-6a-from-right-to-left), the closest COX1 match was *Culex quinquefasciatus* at 100% identity. Several placements remained plausible. The researchers could identify **the *Culex pipiens* complex** while the species remained uncertain.
+
+[Why amplicon length matters](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#what-a-short-fragment-can-miss) · [Compare the three field phylogenies](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement#three-barcodes-from-the-field)
 
 ## Use the software
 
-1. [Install VecTreeID and run the demo](https://github.com/JasonMohabir/VecTreeID/wiki/Getting-started). Check your installation with eight fictional samples.
-2. [Try three examples](https://github.com/JasonMohabir/VecTreeID/wiki/Examples). Find missing labels and see what changes when a sample has two reported sequences.
-3. [Read a result](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results). Follow one sample from the HTML report to its supporting evidence.
+The extension supports COX1 placement and ITS2 similarity searches, one marker per run. The demo uses fictional counts. The field study below covers additional markers.
 
-## Study the biology
+1. [Install VecTreeID](https://github.com/JasonMohabir/VecTreeID/wiki/Getting-started) and run the eight-sample demo.
+2. [Try the examples](https://github.com/JasonMohabir/VecTreeID/wiki/Examples) to explore missing labels and multiple sequences in one sample.
+3. [Read a result](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results) and trace a label back to its evidence.
 
-| Question | Tutorial |
+[Technical reference](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference) · [Troubleshooting](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference#troubleshooting) · [Changes from upstream](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference#what-changed)
+
+## Understand the biology
+
+| Question | Guide |
 | --- | --- |
-| Why did a perfect match lead to a complex? | [Mosquitoes and ambiguous names](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes) |
-| How does a sequence attach to a reference tree? | [Phylogenetic placement](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement) |
-| Can two species share the same barcode? | [Species concepts and gene histories](https://github.com/JasonMohabir/VecTreeID/wiki/Species-concepts) |
-| Where did the mosquitoes come from? | [Map and biogeography of the samples](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) |
-| What did the field study find? | [One illustrated summary of the field results](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results) |
-| Which animals did the authors report? | [Illustrated guide to vertebrate signals](https://github.com/JasonMohabir/VecTreeID/wiki/Blood-meals) |
-| Why do chicken and dog signals differ? | [Blood meals by cytb and 16S](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S) |
-| Does plant DNA prove nectar feeding? | [Plant families and passionflowers with rbcL](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA) |
+| Why could a perfect match identify only a complex? | [Mosquito identification](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes) |
+| How does a sequence fit a tree? | [Phylogenetic placement](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement) |
+| Why might two species share the same barcode? | [Species concepts and gene histories](https://github.com/JasonMohabir/VecTreeID/wiki/Species-concepts) |
 
-The [technical reference](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference) covers inputs, filters, output fields and troubleshooting. [Study notes](https://github.com/JasonMohabir/VecTreeID/wiki/Study-notes) separate the published study from the commands available in this extension.
+## Explore the field study
 
-**Extension developed by Jason T. Mohabir** · [Source code](https://github.com/JasonMohabir/VecTreeID) · [Download](https://github.com/JasonMohabir/VecTreeID/releases/tag/v0.2.1)
+| Question | Guide |
+| --- | --- |
+| What did the authors find? | [Field results in one figure](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results) |
+| Where did the samples come from? | [Sampling map and mosquito tree](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) |
+| Which animals appeared in blood meals? | [Illustrated vertebrate guide](https://github.com/JasonMohabir/VecTreeID/wiki/Blood-meals) |
+| Why do chicken and dog detections differ? | [Blood meals by marker](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S) |
+| What can the plant marker tell us? | [Plant DNA and rbcL](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA) |
+
+[Study notes and citation](https://github.com/JasonMohabir/VecTreeID/wiki/Study-notes) explain the counts and distinguish the published study from the software release.

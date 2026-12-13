@@ -1,4 +1,4 @@
-Run these from the project folder after [installation](https://github.com/JasonMohabir/VecTreeID/wiki/Getting-started). The eight sample IDs and read counts are fictional. An **amplicon sequence variant** (ASV) is a distinct sequence inferred from reads of the same marker. One sample can contain several ASVs.
+Run these from the project folder after [installation](https://github.com/JasonMohabir/VecTreeID/wiki/Getting-started). The eight sample IDs and read counts are fictional. The previews show the current report design. An **amplicon sequence variant** (ASV) is a distinct sequence inferred from reads of the same marker. One sample can contain several ASVs.
 
 ## 1. Find the three samples without labels
 
@@ -8,9 +8,9 @@ python -m vectreeid --demo
 
 Open `results/demo/demo_ITS2.report.html`. Search for `S05`, clear the search, then choose **Assigned**. Five rows remain. Switch back to **All outcomes**.
 
-![The offline report filters eight rows by sample ID and assignment status.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/85d053b02121a9f13d896220987e0031a9124611/docs/report.gif)
+![The offline report filters eight rows by sample ID and assignment status.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/report.gif)
 
-[Static view](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/85d053b02121a9f13d896220987e0031a9124611/docs/report.png) · [All eight rows](https://github.com/JasonMohabir/VecTreeID/blob/main/examples/ITS2/expected.samples.tsv)
+[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/report.png) · [All eight rows](https://github.com/JasonMohabir/VecTreeID/blob/main/examples/ITS2/expected.samples.tsv)
 
 | ID | Input reads | What happened |
 | --- | ---: | --- |

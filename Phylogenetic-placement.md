@@ -1,12 +1,12 @@
-Suppose a barcode fits two branches of a tree almost equally well. The better scoring branch tells you where the sequence fits best. The other branch tells you how specific a name you can defend.
+A perfect match can leave several branches plausible. The [fragment you sequenced](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#what-a-short-fragment-can-miss) may contain no differences that reliably separate close relatives. Placement shows how the evidence is distributed across a reference tree.
 
 ## Three barcodes from the field
 
 A mosquito sequence matched a *Culex quinquefasciatus* reference perfectly. A plant sequence matched **three** passionflower references equally well. In both cases, the tree helped the authors decide how precise a name the evidence could support.
 
-![Three reference phylogenies. The COX1 top hit at 100% identity resolved to the Culex pipiens complex, the cytb hit at 98% to the genus Gallus and three rbcL hits at 99% to the genus Passiflora.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/4657900867990aac4b68e42d9ac2e9464aa66607/docs/field-phylogenies.png)
+![Three reference phylogenies. The COX1 top hit at 100% identity resolved to the Culex pipiens complex, the cytb hit at 98% to the genus Gallus and three rbcL hits at 99% to the genus Passiflora.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/field-phylogenies.png)
 
-[Open the full-resolution comparison](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/4657900867990aac4b68e42d9ac2e9464aa66607/docs/field-phylogenies.png) · [See placement weights in the published figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/7386537e0d119ba99c270e22e10347452131818a/docs/study-figure-6.jpg)
+[Open the full-resolution comparison](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/field-phylogenies.png) · [See placement weights in the published figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/7386537e0d119ba99c270e22e10347452131818a/docs/study-figure-6.jpg)
 
 **How to read the trees.** Each tip represents a named reference sequence. The red diamonds mark the closest sequence matches. The green labels give the authors’ assignments using the full reference trees. The percentages describe identity over the aligned sequence. They cannot tell us the probability that a species name is correct.
 

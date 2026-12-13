@@ -1,8 +1,8 @@
 **Where did the mosquitoes come from?** The survey covered Colombia, Venezuela and Guyana. Guyana contributed **90.2%** of the sample IDs in the supplementary table. That uneven sampling gives Guyana the greatest weight when we combine the three collections.
 
-![Map and COX1 reference tree. Colombia has 120 sample IDs, Venezuela 75 and Guyana 1,793. The table below the map compares the counts for ten selected mosquito labels.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/4657900867990aac4b68e42d9ac2e9464aa66607/docs/sampling-phylogeny.png)
+![Map and COX1 reference tree. Colombia has 120 sample IDs, Venezuela 75 and Guyana 1,793. The table below the map compares the counts for ten selected mosquito labels.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/sampling-phylogeny.png)
 
-[Open the map and tree](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/4657900867990aac4b68e42d9ac2e9464aa66607/docs/sampling-phylogeny.png) · [Map alone](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/7d27e8c6a635f18bca3e715401261673d6bbe0da/docs/sampling-map.png) · [Download Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC12225702.1/MEN-25-e14088-s001.xlsx)
+[Open the map and tree](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/sampling-phylogeny.png) · [Map alone](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/7d27e8c6a635f18bca3e715401261673d6bbe0da/docs/sampling-map.png) · [Download Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC12225702.1/MEN-25-e14088-s001.xlsx)
 
 The inset locates the three countries within South America. Table S1 gives no coordinates, so the shading cannot tell us which parts of each country the team sampled.
 

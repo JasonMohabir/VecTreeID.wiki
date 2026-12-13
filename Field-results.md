@@ -8,7 +8,7 @@
 
 ## Read the four panels
 
-**A · Mosquito identity.** The authors assigned 99% of specimens to a taxonomic group. That includes assignments above species level. A COX1 sequence matched *Culex quinquefasciatus* perfectly, yet the placement supported only the [*Culex pipiens* complex](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes). The illustration shows selected groups. The results text also lists 17 other anophelines and four mosquitoes from the genera *Aedeomyia*, *Coquillettidia*, *Mansonia* and *Culex*.
+**A · Mosquito identity.** The authors assigned 99% of specimens to a taxonomic group. That includes assignments above species level. A COX1 fragment matched *Culex quinquefasciatus* perfectly. [The fragment left several branches plausible](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#what-the-culex-result-means), so the authors reported the *Culex pipiens* complex. The illustration shows selected groups. The results text also lists 17 other anophelines and four mosquitoes from the genera *Aedeomyia*, *Coquillettidia*, *Mansonia* and *Culex*.
 
 **B · Vertebrate DNA.** Follow one column down the [cytb and 16S table](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S). In the *Culex pipiens* complex the authors reported 138 human detections by cytb and 100 by 16S. A specimen can contribute to both counts. Human DNA was the most frequent vertebrate signal.
 
@@ -18,7 +18,7 @@
 
 ## Where did the samples come from?
 
-![The COX1 tree shows ten selected reference taxa next to counts of matching Table S1 labels from Colombia, Venezuela and Guyana. Anopheles darlingi occurs in all three collections.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/4657900867990aac4b68e42d9ac2e9464aa66607/docs/sampling-phylogeny.png)
+![The COX1 tree shows ten selected reference taxa next to counts of matching Table S1 labels from Colombia, Venezuela and Guyana. Anopheles darlingi occurs in all three collections.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/441a1d40a7da72f13015747019874f987ff969a9/docs/sampling-phylogeny.png)
 
 The tree shows how ten selected COX1 references branch. The numbers beside them count exact matches to species names in Table S1. [Check the reference IDs and read the counts](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography#how-to-read-the-mosquito-tree).
 

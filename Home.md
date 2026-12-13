@@ -1,6 +1,6 @@
 ## VecTreeID · A field guide to DNA barcodes
 
-[Field results in one figure](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results) · [Blood meals by marker](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S) · [Plant DNA](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA)
+[Field results in one figure](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results) · [Sampling map](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) · [Blood meals by marker](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S) · [Plant DNA](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA)
 
 **How can a barcode match a mosquito perfectly and still leave its species uncertain?**
 
@@ -23,6 +23,7 @@ In Figure 6A of [Lima-Cordón et al. (2025)](https://doi.org/10.1111/1755-0998.1
 | Why did a perfect match lead to a complex? | [Mosquitoes and ambiguous names](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes) |
 | How does a sequence attach to a reference tree? | [Phylogenetic placement](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement) |
 | Can two species share the same barcode? | [Species concepts and gene histories](https://github.com/JasonMohabir/VecTreeID/wiki/Species-concepts) |
+| Where did the mosquitoes come from? | [Map and biogeography of the samples](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) |
 | What did the field study find? | [One illustrated summary of the field results](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results) |
 | Which animals did the authors report? | [Illustrated guide to vertebrate signals](https://github.com/JasonMohabir/VecTreeID/wiki/Blood-meals) |
 | Why do chicken and dog signals differ? | [Blood meals by cytb and 16S](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S) |

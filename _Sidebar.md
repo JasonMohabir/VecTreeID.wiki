@@ -14,6 +14,7 @@
 - [Phylogenetic placement](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement)
 - [Species concepts](https://github.com/JasonMohabir/VecTreeID/wiki/Species-concepts)
 - [Field results in one figure](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results)
+- [Sampling map and biogeography](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography)
 - [Vertebrate field guide](https://github.com/JasonMohabir/VecTreeID/wiki/Blood-meals)
 - [Blood meals by marker](https://github.com/JasonMohabir/VecTreeID/wiki/Cytb-and-16S)
 - [Plant DNA and rbcL](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA)

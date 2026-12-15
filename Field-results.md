@@ -10,9 +10,9 @@ Across the study, the number of mosquitoes examined varied with the question.
 
 The rows overlap. A specimen like `mosquito-160` can contribute to all three.
 
-[Open the full-resolution figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/field-results.png) · [Map and mosquito tree](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) · [Three field phylogenies](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement#three-barcodes-from-the-field) · [Read the paper](https://doi.org/10.1111/1755-0998.14088) · [Check the counts](https://github.com/JasonMohabir/VecTreeID/wiki/Study-notes#which-counts-are-used-here)
+[Open the full-resolution figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/field-results.png) · [Map and mosquito tree](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography) · [Three field phylogenies](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement#three-barcodes-from-the-field) · [Read the paper](https://doi.org/10.1111/1755-0998.14088) · [Check the counts](https://github.com/JasonMohabir/VecTreeID/wiki/Study-notes#which-counts-are-used-here)
 
-![VecTreeID field findings in Colombia, Guyana and Venezuela. Of 1,986 mosquitoes, 1,966 received a taxonomic assignment. Vertebrate DNA occurred in 337 of 897 tested and plant DNA in 72 of 549. The panels below explain the different groups and measures.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/field-results.png)
+![VecTreeID field findings in Colombia, Guyana and Venezuela. Of 1,986 mosquitoes, 1,966 received a taxonomic assignment. Vertebrate DNA occurred in 337 of 897 tested and plant DNA in 72 of 549. The panels below explain the different groups and measures.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/field-results.png)
 
 *The results come from [Lima-Cordón et al. (2025), §3.5 and Figures 5–6](https://doi.org/10.1111/1755-0998.14088). The illustrations are AI-generated, drawn at independent scales and intended as examples of the reported groups.*
 
@@ -28,7 +28,7 @@ The rows overlap. A specimen like `mosquito-160` can contribute to all three.
 
 ## Where did the samples come from?
 
-![The COX1 tree shows ten selected reference taxa next to counts of matching Table S1 labels from Colombia, Venezuela and Guyana. Anopheles darlingi occurs in all three collections.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/sampling-phylogeny.png)
+![The COX1 tree shows ten selected reference taxa next to counts of matching Table S1 labels from Colombia, Venezuela and Guyana. Anopheles darlingi occurs in all three collections.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/sampling-phylogeny.png)
 
 The branches show relationships among ten selected COX1 reference sequences. [The numbers beside each name](https://github.com/JasonMohabir/VecTreeID/wiki/Biogeography#how-to-read-the-mosquito-tree) count sample IDs with that exact label in the supplementary workbook, Table S1.
 
@@ -41,7 +41,7 @@ Guyana contributed **90.2% of the sample IDs**. *Anopheles darlingi* appears in 
 
 ## Original field results
 
-![Published Figure 5. Panel A shows the mosquito assignments, B the reported genotypes and C the vertebrate and plant detections by marker.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/study-figure-5.jpg)
+![Published Figure 5. Panel A shows the mosquito assignments, B the reported genotypes and C the vertebrate and plant detections by marker.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/study-figure-5.jpg)
 
 *Figure 5 from [Lima-Cordón et al. (2025)](https://doi.org/10.1111/1755-0998.14088), reproduced unchanged under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [See the notes on totals](https://github.com/JasonMohabir/VecTreeID/wiki/Study-notes#a-note-on-the-supplementary-data).*
 

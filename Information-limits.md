@@ -8,7 +8,7 @@ That 50% depends on the assumptions. We can see exactly which ones matter by cha
 
 In the [middle-site example](https://github.com/JasonMohabir/VecTreeID/wiki/Amplicon-information#three-loci-with-the-same-length), the shorter pair of reads covers position 80 and misses 200. All the other visible positions agree across the four labels.
 
-![An A leaves labels 1 and 2 tied. A G leaves labels 3 and 4 tied. Each choice has a one in two chance of being right.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/limits.png)
+![An A leaves labels 1 and 2 tied. A G leaves labels 3 and 4 tied. Each choice has a one in two chance of being right.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/limits.png)
 
 Follow the upper path. If you see **A**, you can rule out 3 and 4. You still have to guess between 1 and 2. If you see **G**, the same problem arises with 3 and 4. Either way, your chance of getting the label right is **1 in 2**.
 

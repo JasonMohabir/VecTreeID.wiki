@@ -10,9 +10,9 @@ python -m vectreeid --demo
 
 Open `results/demo/demo_ITS2.report.html` and search for `S05`. Read its outcome. Clear the search, then choose **Assigned**. Five rows remain. Switch back to **All outcomes** and compare S05, S06 and S07.
 
-![The offline report filters eight rows by sample ID and assignment status.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/report.gif)
+![The offline report filters eight rows by sample ID and assignment status.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/report.gif)
 
-[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/report.png) · [All eight rows](https://github.com/JasonMohabir/VecTreeID/blob/18709e80041427a39c37d4709e222d30a8adba61/examples/ITS2/expected.samples.tsv)
+[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/report.png) · [All eight rows](https://github.com/JasonMohabir/VecTreeID/blob/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/examples/ITS2/expected.samples.tsv)
 
 | Sample | Input reads | Outcome in the report | Why the sample has no label |
 | --- | ---: | --- | --- |
@@ -63,4 +63,4 @@ S06 384 no_eligible_asvs
 S07 0 no_reads
 ```
 
-For the example inputs, see [counts](https://github.com/JasonMohabir/VecTreeID/blob/18709e80041427a39c37d4709e222d30a8adba61/examples/ITS2/ITS2_seqtab.tsv) and [bimera flags](https://github.com/JasonMohabir/VecTreeID/blob/18709e80041427a39c37d4709e222d30a8adba61/examples/ITS2/ASVBimeras.txt). Next, [read a result](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results).
+For the example inputs, see [counts](https://github.com/JasonMohabir/VecTreeID/blob/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/examples/ITS2/ITS2_seqtab.tsv) and [bimera flags](https://github.com/JasonMohabir/VecTreeID/blob/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/examples/ITS2/ASVBimeras.txt). Next, [read a result](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results).

@@ -18,7 +18,7 @@ data/
     └── ITS2_seqtab.tsv
 ```
 
-Compare the [demo count table](https://github.com/JasonMohabir/VecTreeID/blob/18709e80041427a39c37d4709e222d30a8adba61/examples/ITS2/ITS2_seqtab.tsv) with the [bimera flags](https://github.com/JasonMohabir/VecTreeID/blob/18709e80041427a39c37d4709e222d30a8adba61/examples/ITS2/ASVBimeras.txt). The sequence at the top of each count column also appears in the flag file. A bimera flag marks a possible combination of two parent sequences.
+Compare the [demo count table](https://github.com/JasonMohabir/VecTreeID/blob/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/examples/ITS2/ITS2_seqtab.tsv) with the [bimera flags](https://github.com/JasonMohabir/VecTreeID/blob/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/examples/ITS2/ASVBimeras.txt). The sequence at the top of each count column also appears in the flag file. A bimera flag marks a possible combination of two parent sequences.
 
 | File | Requirements |
 | --- | --- |
@@ -69,7 +69,7 @@ See [the mosquito case study](https://github.com/JasonMohabir/VecTreeID/wiki/Mos
 
 ### Sample outcomes
 
-[Follow a sample through its result files](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results) or compare your demo with [the expected table](https://github.com/JasonMohabir/VecTreeID/blob/18709e80041427a39c37d4709e222d30a8adba61/examples/ITS2/expected.samples.tsv).
+[Follow a sample through its result files](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results) or compare your demo with [the expected table](https://github.com/JasonMohabir/VecTreeID/blob/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/examples/ITS2/expected.samples.tsv).
 
 The **sample table** keeps one row per input ID. To interpret a row, read three sets of columns together.
 

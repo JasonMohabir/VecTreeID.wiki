@@ -4,13 +4,13 @@
 
 A **barcode** is a short stretch of DNA used for identification. Compare species A and B across the whole diagram. Now cover both ends. Can you tell them apart using only the green columns?
 
-![The sample covers eight identical positions. Two differences between the reference sequences fall outside the fragment.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/fragment.png)
+![The sample covers eight identical positions. Two differences between the reference sequences fall outside the fragment.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/fragment.png)
 
 *Invented sequences. [Watch the comparison](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#what-a-short-fragment-can-miss).*
 
 Both differences fall outside the sample. A and B could be distinct species even though every base in the barcode matches both.
 
-In the [published mosquito example](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#read-figure-6a-from-right-to-left), the best match was *Culex quinquefasciatus* at 100% identity. Several branches of the *Culex pipiens* complex remained plausible. [Figure 6A](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/study-figure-6.jpg) leaves open why the species remained uncertain.
+In the [published mosquito example](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#read-figure-6a-from-right-to-left), the best match was *Culex quinquefasciatus* at 100% identity. Several branches of the *Culex pipiens* complex remained plausible. [Figure 6A](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/study-figure-6.jpg) leaves open why the species remained uncertain.
 
 ## Three ways to ask the question
 
@@ -34,9 +34,9 @@ That task is **identification**. VecTreeID works with names already in the refer
 
 The **species tree** traces the history of populations. A **gene tree** traces copies of one gene through those populations. In the animation, read from the present at the bottom toward the past at the top. Which pair joins first in each tree?
 
-![A and B are sister species. Their two gene copies enter the older population separately. The copy from A joins C first, giving a different gene tree.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/lineages.gif)
+![A and B are sister species. Their two gene copies enter the older population separately. The copy from A joins C first, giving a different gene tree.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/lineages.gif)
 
-[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/lineages.png) · *Hypothetical example of incomplete lineage sorting.*
+[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/lineages.png) · *Hypothetical example of incomplete lineage sorting.*
 
 1. **Follow the shaded populations.** A and B enter a shared ancestral population before either joins C. The species tree groups **A with B**.
 2. **Follow the colored lines.** A dot marks a **coalescence**, the point where two gene copies trace back to the same ancestral copy. The copies from A and B pass through their shared ancestral population without meeting.

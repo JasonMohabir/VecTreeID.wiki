@@ -6,9 +6,9 @@ In [§3.5 of the VecTreeID paper](https://doi.org/10.1111/1755-0998.14088), the 
 
 ## Four wild mammals
 
-![Capybara, southern pudu, male red brocket deer with two short spike antlers, and Central American agouti. The southern pudu label requires geographic verification.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/wildlife.jpg)
+![Capybara, southern pudu, male red brocket deer with two short spike antlers, and Central American agouti. The southern pudu label requires geographic verification.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/wildlife.jpg)
 
-The article text names the four species pictured here. [Figure 5C](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/study-figure-5.jpg) groups those findings by genus or family. A genus can contain several species, and a family can contain several genera. Read across each row to see how much detail the figure preserves.
+The article text names the four species pictured here. [Figure 5C](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/study-figure-5.jpg) groups those findings by genus or family. A genus can contain several species, and a family can contain several genera. Read across each row to see how much detail the figure preserves.
 
 | Species named in the article | Group in Figure 5C | What the figure tells us |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ For a regional species list, retain **Cervidae** and preserve *Pudu puda* in a s
 
 ## Humans, domestic animals and other wildlife
 
-![Human Homo sapiens, chicken Gallus, dog Canis, cattle Bos, pig Sus, rat Rattus, cat Felis, deer Cervidae and sheath-tailed bat Emballonuridae.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/hosts.jpg)
+![Human Homo sapiens, chicken Gallus, dog Canis, cattle Bos, pig Sus, rat Rattus, cat Felis, deer Cervidae and sheath-tailed bat Emballonuridae.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/hosts.jpg)
 
 *Both sets of illustrations are AI-generated. Each drawing shows one example of a reported group, at its own scale. The images supply no additional evidence that an animal was present.*
 

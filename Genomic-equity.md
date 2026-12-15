@@ -61,7 +61,7 @@ These are proposals for collaboration. The [WHO network’s equity goal](https:/
 
 Two fictional districts each submit eight specimens. Two programs each return eight results in total. Look down the **District B** column. Which program gives that team evidence it can use?
 
-![Both programs return 8 of 16 results. The first returns 4 to each district. The second returns all 8 to District A and none to District B.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/access.png)
+![Both programs return 8 of 16 results. The first returns 4 to each district. The second returns all 8 to District A and none to District B.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/access.png)
 
 Both programs return **50% overall**. District B receives four results in the first program and zero in the second. The overall percentage hides that difference.
 

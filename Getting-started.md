@@ -1,4 +1,4 @@
-**A successful demo shows all eight sample IDs. Five receive a name.** The other three rows explain why VecTreeID could not assign a name. You can [preview the eight rows](https://github.com/JasonMohabir/VecTreeID/blob/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/examples/ITS2/expected.samples.tsv) before installing anything.
+**A successful demo shows all eight sample IDs. Five receive a name.** The other three rows explain why VecTreeID could not assign a name. You can [preview the eight rows](https://github.com/JasonMohabir/VecTreeID/blob/5808fd306e821c1801b277ea0c9570dadf02d460/examples/ITS2/expected.samples.tsv) before installing anything.
 
 The demo uses four sequences from the included ITS2 reference catalog. The sample IDs, read counts and exclusion flags are fictional. Looking up sequences already in the catalog checks the installation. Measuring identification accuracy requires independent specimens with known identities.
 
@@ -42,14 +42,14 @@ python -m vectreeid --demo --check
 python -m vectreeid --demo
 ```
 
-![Terminal transcript of the ITS2 demo. Five of eight samples receive at least one assignment. The last two lines give the sample table and report paths.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/demo.gif)
+![Terminal transcript of the ITS2 demo. Five of eight samples receive at least one assignment. The last two lines give the sample table and report paths.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/demo.gif)
 
 **Why are there three sequences but five samples?** The check counts distinct sequences and samples separately. In the demo, three of the four sequences pass the filters. Five samples contain at least one of those sequences and pass the sample filters. Several samples can contain the same sequence.
 
 ### Check your report
 
 * Open `results/demo/demo_ITS2.report.html` in a browser. The report runs offline. Look for **5 of 8 samples assigned (62.5%)**.
-* Compare `results/demo/demo_ITS2.samples.tsv` to the [expected eight rows](https://github.com/JasonMohabir/VecTreeID/blob/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/examples/ITS2/expected.samples.tsv).
+* Compare `results/demo/demo_ITS2.samples.tsv` to the [expected eight rows](https://github.com/JasonMohabir/VecTreeID/blob/5808fd306e821c1801b277ea0c9570dadf02d460/examples/ITS2/expected.samples.tsv).
 * Keep the results folder together so the report links continue to work.
 
 If your counts differ or the check fails, start with [troubleshooting](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference#troubleshooting). Otherwise, [find out why three samples have no name](https://github.com/JasonMohabir/VecTreeID/wiki/Examples), [trace a name back to a reference](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results) or [check the format of your own input](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference#input-contract).

@@ -6,9 +6,9 @@ Start with [one query and two plausible branches](#read-the-tree). Then see [how
 
 In this invented example, species A and B belong to a group of closely related species called **Complex AB**. Species C falls outside that group. Watch the query move. Which name still fits at both positions?
 
-![One query is tested on A and B. The two retained branches have relative weights of 0.58 and 0.42. Their shared taxonomic label is Complex AB.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/placement.gif)
+![One query is tested on A and B. The two retained branches have relative weights of 0.58 and 0.42. Their shared taxonomic label is Complex AB.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/placement.gif)
 
-[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/placement.png) · *The tree and weights are hypothetical.*
+[Still image](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/placement.png) · *The tree and weights are hypothetical.*
 
 1. **Find the tips on the right.** Each tip represents a reference sequence. Follow A and B to the left. The fork where their branches meet represents their most recent common ancestor.
 2. **Follow the query.** Each position shows a possible attachment point for the same sequence. The relationships among the references stay fixed.
@@ -50,9 +50,9 @@ The separate **monophyly** check asks whether the collected tips include every d
 
 In the published study, a [mosquito fragment](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes#what-a-short-fragment-can-miss) matched a reference perfectly, while a plant fragment had three equally good matches. In each panel, compare the **red diamonds** marking the closest matches with the **green label** giving the authors' assignment.
 
-![Three reference phylogenies. The COX1 top hit at 100% identity resolved to the Culex pipiens complex, the cytb hit at 98% to the genus Gallus and three rbcL hits at 99% to the genus Passiflora.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/field-phylogenies.png)
+![Three reference phylogenies. The COX1 top hit at 100% identity resolved to the Culex pipiens complex, the cytb hit at 98% to the genus Gallus and three rbcL hits at 99% to the genus Passiflora.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/field-phylogenies.png)
 
-[Open the full-resolution comparison](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/field-phylogenies.png) · [See placement weights in the published figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/study-figure-6.jpg)
+[Open the full-resolution comparison](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/field-phylogenies.png) · [See placement weights in the published figure](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/study-figure-6.jpg)
 
 The **percent identity** tells you what fraction of aligned bases agree with a reference. The authors used the full trees to assign names. The simplified drawings show selected tips and omit the placement weights.
 

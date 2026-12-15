@@ -6,7 +6,7 @@ Each **marker** is a stretch of vertebrate mitochondrial DNA that helps identify
 
 ## What each marker detected
 
-![Blood-meal detections by mosquito group, host and marker. The counts from section 3.5 are detailed below.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/host-markers.jpg)
+![Blood-meal detections by mosquito group, host and marker. The counts from section 3.5 are detailed below.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/host-markers.jpg)
 
 [Section 3.5 of Lima-Cordón et al. (2025)](https://doi.org/10.1111/1755-0998.14088) gives the detections below. Each number counts detections of one host with one marker in the named mosquito group. Where the authors list a host without giving a count, we show the name alone.
 
@@ -22,7 +22,7 @@ Each **marker** is a stretch of vertebrate mitochondrial DNA that helps identify
 
 ## Why the counts differ in Figure 5C
 
-Why does [Figure 5C](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/study-figure-5.jpg) show **81** for 16S in *Anopheles* when the list above gives **54**? The figure covers **all reported hosts** across the entire mosquito genus *Anopheles*. The list gives 54 detections of human DNA in just one mosquito species, *An. darlingi*. The same distinction applies to the cytb counts of 56 and 49.
+Why does [Figure 5C](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/study-figure-5.jpg) show **81** for 16S in *Anopheles* when the list above gives **54**? The figure covers **all reported hosts** across the entire mosquito genus *Anopheles*. The list gives 54 detections of human DNA in just one mosquito species, *An. darlingi*. The same distinction applies to the cytb counts of 56 and 49.
 
 | Mosquito group | cytb bar label | 16S bar label |
 | --- | ---: | ---: |
@@ -39,10 +39,10 @@ One difference remains unexplained. For cytb in the *Culex pipiens* complex, the
 
 ## How specific is the chicken identification?
 
-![A cytb sequence matched Gallus gallus at 98% identity. The selected reference branches also include Gallus sonneratii. The reported identification was Gallus.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/gallus-tree.png)
+![A cytb sequence matched Gallus gallus at 98% identity. The selected reference branches also include Gallus sonneratii. The reported identification was Gallus.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/gallus-tree.png)
 
 *Selected branches redrawn from [Lima-Cordón et al. (2025), Figure 6B](https://doi.org/10.1111/1755-0998.14088) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The diamond marks the closest sequence match. Placement weights are omitted. The illustration is AI-generated.*
 
-In [Figure 6B](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/study-figure-6.jpg), the closest match to a cytb sequence was *Gallus gallus* at **98% sequence identity**. That means 98% of the aligned DNA bases agreed. To decide which name to report, the authors examined [where the sequence fit on the tree](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement). The evidence supported the genus *Gallus*. The species remained uncertain.
+In [Figure 6B](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/study-figure-6.jpg), the closest match to a cytb sequence was *Gallus gallus* at **98% sequence identity**. That means 98% of the aligned DNA bases agreed. To decide which name to report, the authors examined [where the sequence fit on the tree](https://github.com/JasonMohabir/VecTreeID/wiki/Phylogenetic-placement). The evidence supported the genus *Gallus*. The species remained uncertain.
 
 [Animals behind the blood-meal names](https://github.com/JasonMohabir/VecTreeID/wiki/Blood-meals) · [Plant DNA and rbcL](https://github.com/JasonMohabir/VecTreeID/wiki/Plant-DNA) · [All field results](https://github.com/JasonMohabir/VecTreeID/wiki/Field-results)

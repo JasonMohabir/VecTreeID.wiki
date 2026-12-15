@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/brand/vectreeid-dark.png">
-  <img alt="VecTreeID" src="https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/brand/vectreeid.png" width="300">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/brand/vectreeid-dark.png">
+  <img alt="VecTreeID" src="https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/brand/vectreeid.png" width="300">
 </picture>
 
 **[Download v0.2.2](https://github.com/JasonMohabir/VecTreeID/releases/download/v0.2.2/VecTreeID-0.2.2.zip)** · [Installation](https://github.com/JasonMohabir/VecTreeID/wiki/Getting-started) · [Input formats](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference#input-contract) · [Troubleshooting](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference#troubleshooting)
@@ -16,7 +16,7 @@ Open the HTML report in a browser or use the TSV files for analysis. Keep the fi
 | `*.batch_assignment.results.tsv` | All reported sequence variants for each sample. |
 | `*.asv_assignment.results.tsv` | Reference matches for each sequence variant. |
 
-[View the demo report](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/report.png) · [Sample table](https://github.com/JasonMohabir/VecTreeID/blob/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/examples/ITS2/expected.samples.tsv) · [Trace an assignment](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results) · [Status codes](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference#sample-outcomes)
+[View the demo report](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/report.png) · [Sample table](https://github.com/JasonMohabir/VecTreeID/blob/5808fd306e821c1801b277ea0c9570dadf02d460/examples/ITS2/expected.samples.tsv) · [Trace an assignment](https://github.com/JasonMohabir/VecTreeID/wiki/Reading-results) · [Status codes](https://github.com/JasonMohabir/VecTreeID/wiki/Technical-reference#sample-outcomes)
 
 ## Run a sample
 
@@ -31,7 +31,7 @@ For your own data, choose one marker per run. Use `python -m vectreeid queries.f
 
 Two species can share every base in the measured fragment. In this illustration the differences lie outside the sample. Check the reported rank before interpreting an identification as a species.
 
-![Two fictional references match all eight observed bases and differ outside the fragment.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/bf3bee0c94e9b85330e5e1e87cf69acf4698b800/docs/fragment.gif)
+![Two fictional references match all eight observed bases and differ outside the fragment.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/5808fd306e821c1801b277ea0c9570dadf02d460/docs/fragment.gif)
 
 [Read length](https://github.com/JasonMohabir/VecTreeID/wiki/Amplicon-information) · [Information limits](https://github.com/JasonMohabir/VecTreeID/wiki/Information-limits) · [Genomic equity](https://github.com/JasonMohabir/VecTreeID/wiki/Genomic-equity) · [Mosquito example](https://github.com/JasonMohabir/VecTreeID/wiki/Mosquitoes)
 

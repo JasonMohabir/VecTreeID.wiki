@@ -1,4 +1,4 @@
-**Start with the sample ID.** Open the [expected sample table](https://github.com/JasonMohabir/VecTreeID/blob/03a0db5ced6c4dc8f23cdffc6413d02cfb042ae5/examples/ITS2/expected.samples.tsv) or the [demo](https://github.com/JasonMohabir/VecTreeID/wiki/Getting-started) report at `results/demo/demo_ITS2.report.html`. Find S01. Each row summarizes a sample. An **amplicon sequence variant** (ASV) is a distinct sequence inferred from reads of the same marker. Many reads can support one ASV.
+**Start with the sample ID.** Open the [expected sample table](https://github.com/JasonMohabir/VecTreeID/blob/18709e80041427a39c37d4709e222d30a8adba61/examples/ITS2/expected.samples.tsv) or the [demo](https://github.com/JasonMohabir/VecTreeID/wiki/Getting-started) report at `results/demo/demo_ITS2.report.html`. Find S01. Each row summarizes a sample. An **amplicon sequence variant** (ASV) is a distinct sequence inferred from reads of the same marker. Many reads can support one ASV.
 
 | Question | S01 in the report | Interpretation |
 | --- | --- | --- |

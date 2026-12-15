@@ -6,13 +6,13 @@
 
 A **locus** is a region of the genome. An **amplicon** is a stretch of DNA copied from that region. A **read** is a sequence of DNA letters, or bases, recorded by the sequencer. The two arrows below show **paired reads** starting at opposite ends of one fragment.
 
-![The forward and reverse primer regions flank the target. The two read arrows point inward.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/03a0db5ced6c4dc8f23cdffc6413d02cfb042ae5/docs/brand/social-preview.png)
+![The forward and reverse primer regions flank the target. The two read arrows point inward.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/brand/social-preview.png)
 
 Read **2 × 150** as “two reads of 150 bases each.” We compare [iSeq 100 at 2 × 150 bp](https://www.illumina.com/systems/sequencing-platforms/iseq/specifications.html) with [MiSeq v2 at 2 × 250 bp](https://www.illumina.com/systems/sequencing-platforms/miseq/specifications.html). These are two configurations. MiSeq also supports other lengths.
 
 **Follow the arrows on the same 400-base fragment.** We number positions from 1 on the left to 400 on the right. This invented example assumes we know exactly where each read starts and every base is usable and correct.
 
-![Paired 150-base reads miss positions 151–250. Paired 250-base reads cover those same positions twice.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/03a0db5ced6c4dc8f23cdffc6413d02cfb042ae5/docs/read-spans.png)
+![Paired 150-base reads miss positions 151–250. Paired 250-base reads cover those same positions twice.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/read-spans.png)
 
 | Reads | Positions seen from the left | Positions seen from the right | Different positions seen |
 | --- | --- | --- | ---: |
@@ -56,11 +56,11 @@ Start with the first row. **AC** means A at position 80 and C at position 200. A
 
 Watch which labels share an underline. They look identical over the green positions. A filled diamond marks a site we can see. An open diamond marks one we miss.
 
-![Longer reads split the two pairs only in the middle-site example. The end site is already visible and the redundant site repeats the first distinction.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/03a0db5ced6c4dc8f23cdffc6413d02cfb042ae5/docs/amplicon-bits.gif)
+![Longer reads split the two pairs only in the middle-site example. The end site is already visible and the redundant site repeats the first distinction.](https://raw.githubusercontent.com/JasonMohabir/VecTreeID/18709e80041427a39c37d4709e222d30a8adba61/docs/amplicon-bits.gif)
 
 ### Try the comparison
 
-[Open the explorer file on GitHub](https://github.com/JasonMohabir/VecTreeID/blob/03a0db5ced6c4dc8f23cdffc6413d02cfb042ae5/docs/amplicon-information.html), choose **Download raw file**, then open the saved HTML file in a browser. It works offline.
+[Open the explorer file on GitHub](https://github.com/JasonMohabir/VecTreeID/blob/18709e80041427a39c37d4709e222d30a8adba61/docs/amplicon-information.html), choose **Download raw file**, then open the saved HTML file in a browser. It works offline.
 
 1. Start with **Middle site**, **Both ends** and **150**. Which letter would separate labels 1 and 2? Select **250** to check.
 2. Switch to **End site**. Choose **Left**, then **Both ends**. Which read sees site 360?
